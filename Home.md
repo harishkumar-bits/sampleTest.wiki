@@ -10,6 +10,10 @@ Below we are attaching an image.
 
 
 
+```java
+System.out.println("GfG1");
+```
+
 ```javascript
 console.log('testing github-wiki')
 ```
