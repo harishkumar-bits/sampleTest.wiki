@@ -10,7 +10,7 @@
 ```javascript
 console.log('testing github-wiki')
 ```
-```objective c
+```objectivec
 NSLog("testing here")
 
 print("testing")
