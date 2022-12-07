@@ -10,3 +10,8 @@
 ```javascript
 console.log('testing github-wiki')
 ```
+```objective c
+NSLog("testing here")
+
+print("testing")
+```
